@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ankara İş İlanları — Güncel İş Fırsatları ve Kanallarımız</title>
+    <meta
+      name="description"
+      content="Ankara'nın tüm ilçelerinden güncel tam zamanlı, yarı zamanlı, vardiyalı ve uzaktan iş ilanları. WhatsApp, Instagram, Telegram ve Facebook kanallarımızı tek adresten takip edin."
+    />
+    <meta property="og:title" content="Ankara İş İlanları (@06is.ilanlari)" />
+    <meta
+      property="og:description"
+      content="Ankara genelindeki güncel iş ilanlarına ulaşın, kanallarımıza ücretsiz katılın ve işveren olarak ilanınızı paylaşın."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316324f'/%3E%3Crect x='20' y='47' width='24' height='5' rx='2.5' fill='%23b83a2d'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='26' fill='%23ffffff'%3E06%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#ilanlar">İlanlara geç</a>
+
+    <!-- Üst Menü -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brandLink" aria-label="Ankara İş İlanları Ana Sayfa">
+          <span class="brand-badge" aria-hidden="true">06</span>
+          <span class="brand-text">
+            <strong class="brand-title">ANKARA İŞ İLANLARI</strong>
+            <span class="brand-handle">@06is.ilanlari</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Ana navigasyon">
+          <a href="#ilanlar">İlanlar</a>
+          <a href="#kanallar">Kanallarımız</a>
+          <a href="#ilceler">İlçeler</a>
+          <a href="#sss">Bilgi</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm saved-btn"
+            id="openSavedBtn"
+            aria-label="Kaydedilen ilanları aç"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+            </svg>
+            <span class="saved-label">Kaydedilenler</span>
+            <span class="saved-count" id="savedCount">0</span>
+          </button>
+
+          <button type="button" class="btn btn-primary btn-sm" id="openPostModalBtn">
+            İlan Ver
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Kahraman (Hero) Bölümü -->
+      <section class="hero" aria-labelledby="heroHeading">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="assets/ankara-hero.jpg"
+            alt=""
+            width="1280"
+            height="720"
+            fetchpriority="high"
+          />
+          <div class="hero-scrim"></div>
+        </div>
+
+        <div class="container hero-content">
+          <p class="hero-eyebrow">Ankara Genelinde Ücretsiz İş Ağı</p>
+          <h1 id="heroHeading" class="hero-title">
+            Ankara’nın güncel iş ilanları tek adreste.
+          </h1>
+          <p class="hero-lead">
+            Çankaya’dan OSTİM’e, Sincan’dan Batıkent’e her gün seçilmiş tam
+            zamanlı, yarı zamanlı ve vardiyalı ilanları WhatsApp, Instagram,
+            Telegram ve Facebook kanallarımızda paylaşıyoruz.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              id="heroWhatsappCta"
+              href="https://whatsapp.com/channel/0029VbCCa3SFSAsunUFUyH0v"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 0 0 5.85 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.2-3.52-8.41ZM12.06 21.84h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.69.97.98-3.6-.23-.37a9.86 9.86 0 0 1-1.51-5.28c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.87-9.95 9.87Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>WhatsApp Kanalına Katıl</span>
+            </a>
+
+            <a
+              id="heroInstagramCta"
+              href="https://www.instagram.com/06is.ilanlari?hvrq=YmVyeXAzb3d5ZXRl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-hero-secondary btn-lg"
+            >
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span>Instagram’da Takip Et</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hızlı Arama Paneli -->
+      <section class="search-strip" aria-label="İlan arama ve filtreleme">
+        <div class="container">
+          <form class="search-card" id="searchForm" autocomplete="off">
+            <div class="search-field search-field-grow">
+              <label for="searchInput" class="sr-only">Pozisyon, firma veya semt ara</label>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Pozisyon, sektör veya semt ara (ör. Kızılay, CNC, kurye)..."
+              />
+            </div>
+
+            <div class="search-divider" aria-hidden="true"></div>
+
+            <div class="search-field">
+              <label for="districtSelect" class="sr-only">İlçe seçin</label>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <select id="districtSelect">
+                <option value="">Tüm İlçeler</option>
+              </select>
+            </div>
+
+            <div class="search-divider" aria-hidden="true"></div>
+
+            <div class="search-field">
+              <label for="typeSelect" class="sr-only">Çalışma şekli</label>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              <select id="typeSelect">
+                <option value="">Tüm Çalışma Şekilleri</option>
+                <option value="Tam Zamanlı">Tam Zamanlı</option>
+                <option value="Yarı Zamanlı">Yarı Zamanlı</option>
+                <option value="Vardiyalı">Vardiyalı</option>
+                <option value="Staj">Staj</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary search-submit" id="searchBtn">
+              İlan Ara
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Öne Çıkan İlan Listesi -->
+      <section class="section" id="ilanlar" aria-labelledby="listingsHeading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="listingsHeading" class="section-title">Örnek İlan Akışı</h2>
+              <p class="section-subtitle">
+                Canlı ve en yeni ilanlar öncelikli olarak kanallarımızda yayınlanır.
+                Aşağıda Ankara ilçelerine göre ilan görünümünü deneyebilirsiniz.
+              </p>
+            </div>
+
+            <div class="results-meta" id="resultsMeta" aria-live="polite">
+              <span id="resultsCount">10 ilan gösteriliyor</span>
+              <button type="button" class="link-reset" id="resetFiltersBtn" hidden>
+                Filtreleri temizle
+              </button>
+            </div>
+          </div>
+
+          <!-- Kategori Çipleri -->
+          <div class="chip-bar" id="categoryChips" role="tablist" aria-label="Sektör kategorileri">
+            <!-- JS ile doldurulur -->
+          </div>
+
+          <!-- İlan Kartları Izgarası -->
+          <div class="jobs-grid" id="jobsGrid">
+            <!-- JS ile doldurulur -->
+          </div>
+
+          <!-- Boş Durum -->
+          <div class="empty-state" id="emptyState" hidden>
+            <h3>Aramanıza uygun ilan bulunamadı</h3>
+            <p>
+              Farklı bir kelime deneyebilir veya tüm filtreleri sıfırlayabilirsiniz.
+              Yeni ilanları kaçırmamak için WhatsApp kanalımıza katılabilirsiniz.
+            </p>
+            <div class="empty-actions">
+              <button type="button" class="btn btn-outline" id="emptyResetBtn">
+                Tüm İlanları Göster
+              </button>
+              <a
+                href="https://whatsapp.com/channel/0029VbCCa3SFSAsunUFUyH0v"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                WhatsApp’ta Bildirim Al
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kanallarımız Bölümü -->
+      <section class="section section-muted" id="kanallar" aria-labelledby="channelsHeading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="channelsHeading" class="section-title">Resmî Kanallarımız</h2>
+              <p class="section-subtitle">
+                İlanları en hızlı WhatsApp kanalından takip edebilir, günlük özetler için
+                Instagram, Telegram ve Facebook hesaplarımıza katılabilirsiniz.
+              </p>
+            </div>
+          </div>
+
+          <div class="channels-grid" id="channelsGrid">
+            <!-- JS ile config.js üzerinden doldurulur -->
+          </div>
+        </div>
+      </section>
+
+      <!-- İlçelere Göre Hızlı Erişim -->
+      <section class="section" id="ilceler" aria-labelledby="districtsHeading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="districtsHeading" class="section-title">İlçeye Göre Keşfet</h2>
+              <p class="section-subtitle">
+                Çalışmak istediğiniz bölgeyi seçerek ilan listesini anında filtreleyin.
+              </p>
+            </div>
+          </div>
+
+          <div class="district-grid" id="districtGrid">
+            <!-- JS ile doldurulur -->
+          </div>
+        </div>
+      </section>
+
+      <!-- İşveren Çağrı Alanı -->
+      <section class="section employer-section" aria-labelledby="employerHeading">
+        <div class="container">
+          <div class="employer-banner">
+            <div class="employer-copy">
+              <p class="employer-eyebrow">İşverenler İçin</p>
+              <h2 id="employerHeading">Ankara’da ekip arkadaşı mı arıyorsunuz?</h2>
+              <p>
+                İlan bilgilerinizi birkaç saniyede düzenleyin; oluşturduğunuz hazır metni
+                kopyalayarak doğrudan WhatsApp veya Instagram üzerinden bize iletin.
+              </p>
+            </div>
+            <div class="employer-actions">
+              <button type="button" class="btn btn-light btn-lg" id="bannerPostBtn">
+                Ücretsiz İlan Metni Hazırla
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sık Sorulan Sorular / Güvenli Başvuru -->
+      <section class="section section-muted" id="sss" aria-labelledby="faqHeading">
+        <div class="container faq-layout">
+          <div class="faq-intro">
+            <h2 id="faqHeading" class="section-title">Bilgilendirme & Sık Sorulanlar</h2>
+            <p class="section-subtitle">
+              Adaylarımız ve işverenlerimiz için kısa hatırlatmalar.
+            </p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Yeni iş ilanları en hızlı nerede paylaşılıyor?</summary>
+              <p>
+                Günlük ilanlar ilk olarak WhatsApp kanalımızda yayınlanır. Bildirimleri açık
+                tutarak uygun pozisyonlara erken başvuru yapabilirsiniz.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>İlanlara başvuru yaparken nelere dikkat etmeliyim?</summary>
+              <p>
+                Hiçbir işveren adaydan ön kayıt, dosya veya kapora ücreti talep etmemelidir.
+                Şüpheli gördüğünüz bir ilanı Instagram üzerinden bize bildirerek kaldırılmasını
+                sağlayabilirsiniz.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>İşveren olarak ilanımı nasıl yayınlatabilirim?</summary>
+              <p>
+                Üst menüdeki <strong>İlan Ver</strong> butonuna tıklayıp pozisyon, ilçe,
+                çalışma şekli ve iletişim bilgilerinizi girin. Hazırlanan düzenli ilan metnini
+                tek tıkla kopyalayıp bize mesaj olarak göndermeniz yeterlidir.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Telegram ve Facebook bağlantılarınız aktif mi?</summary>
+              <p>
+                Telegram ve Facebook hesap bağlantılarımız kanal ayarları dosyasına eklendiği
+                anda bu sayfada doğrudan açılabilir hale gelir.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Alt Bilgi -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-badge" aria-hidden="true">06</span>
+          <div>
+            <strong>ANKARA İŞ İLANLARI</strong>
+            <p>Ankara’daki iş arayanlarla işverenleri buluşturan güncel duyuru ağı.</p>
+          </div>
+        </div>
+
+        <div class="footer-links" aria-label="Alt menü">
+          <a href="#ilanlar">İlanlar</a>
+          <a href="#kanallar">Kanallar</a>
+          <a href="https://whatsapp.com/channel/0029VbCCa3SFSAsunUFUyH0v" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://www.instagram.com/06is.ilanlari?hvrq=YmVyeXAzb3d5ZXRl" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="currentYear">2027</span> Ankara İş İlanları · @06is.ilanlari</span>
+        <span>Sitedeki örnek ilanlar gösterim amaçlıdır; güncel ilanlar kanallarımızdan paylaşılır.</span>
+      </div>
+    </footer>
+
+    <!-- İlan Detay Modalı -->
+    <div class="modal-backdrop" id="jobModal" hidden aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="jobModalTitle">
+        <button type="button" class="modal-close" data-close-modal="jobModal" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div id="jobModalBody">
+          <!-- JS ile doldurulur -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Kaydedilen İlanlar Çekmecesi -->
+    <div class="modal-backdrop drawer-backdrop" id="savedDrawer" hidden aria-hidden="true">
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="savedDrawerTitle">
+        <div class="drawer-head">
+          <h2 id="savedDrawerTitle">Kaydedilen İlanlar</h2>
+          <button type="button" class="modal-close static-close" data-close-modal="savedDrawer" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="drawer-body" id="savedDrawerBody"></div>
+      </div>
+    </div>
+
+    <!-- İlan Ver / Metin Hazırlayıcı Modalı -->
+    <div class="modal-backdrop" id="postModal" hidden aria-hidden="true">
+      <div class="modal-dialog modal-wide" role="dialog" aria-modal="true" aria-labelledby="postModalTitle">
+        <button type="button" class="modal-close" data-close-modal="postModal" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <h2 id="postModalTitle" class="modal-title">İlan Metni Oluştur</h2>
+        <p class="modal-desc">
+          Aşağıdaki bilgileri doldurun. Kanallarımızda paylaşılmaya hazır düzenli ilan
+          metniniz anında oluşsun.
+        </p>
+
+        <form id="postJobForm" class="post-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="pfTitle">Pozisyon Adı *</label>
+              <input id="pfTitle" type="text" required placeholder="Örn: Ön Muhasebe Uzmanı" />
+            </div>
+            <div class="form-group">
+              <label for="pfCompany">Firma / İşletme Adı *</label>
+              <input id="pfCompany" type="text" required placeholder="Örn: Başkent Lojistik" />
+            </div>
+            <div class="form-group">
+              <label for="pfDistrict">İlçe / Semt *</label>
+              <input id="pfDistrict" type="text" required placeholder="Örn: Çankaya / Kızılay" />
+            </div>
+            <div class="form-group">
+              <label for="pfType">Çalışma Şekli *</label>
+              <select id="pfType" required>
+                <option value="Tam Zamanlı">Tam Zamanlı</option>
+                <option value="Yarı Zamanlı">Yarı Zamanlı</option>
+                <option value="Vardiyalı">Vardiyalı</option>
+                <option value="Uzaktan / Hibrit">Uzaktan / Hibrit</option>
+                <option value="Staj">Staj</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pfSalary">Maaş / Yan Haklar</label>
+              <input id="pfSalary" type="text" placeholder="Örn: 30.000 TL + Yemek + SGK" />
+            </div>
+            <div class="form-group">
+              <label for="pfContact">Başvuru İletişim *</label>
+              <input id="pfContact" type="text" required placeholder="Örn: Tel / E-posta / Adres" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="pfNotes">Kısa Açıklama ve Aranan Nitelikler</label>
+            <textarea
+              id="pfNotes"
+              rows="3"
+              placeholder="Çalışma saatleri, servis güzergâhı veya deneyim beklentisi..."
+            ></textarea>
+          </div>
+
+          <div class="preview-box" id="generatedPreviewWrap" hidden>
+            <div class="preview-head">
+              <span>Paylaşıma Hazır İlan Metni</span>
+              <button type="button" class="btn btn-outline btn-sm" id="copyPostBtn">
+                Metni Kopyala
+              </button>
+            </div>
+            <pre id="generatedPostText"></pre>
+            <div class="preview-actions">
+              <a
+                href="https://www.instagram.com/06is.ilanlari?hvrq=YmVyeXAzb3d5ZXRl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-instagram btn-sm"
+              >
+                Instagram’dan İlet
+              </a>
+              <a
+                href="https://whatsapp.com/channel/0029VbCCa3SFSAsunUFUyH0v"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-sm"
+              >
+                WhatsApp Kanalına Git
+              </a>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">İlan Metnini Oluştur</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bildirim (Toast) -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
